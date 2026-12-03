@@ -26,7 +26,7 @@ Based on the product source, November 2026:
 - **Customer portal**: a link where a customer can view their invoice.
 - **Teams and control**: users, roles and permissions, approvals and an audit log.
 
-A Flutter mobile app is built alongside the web app, with dashboard, invoices, quotes, customers, products, expenses, bills, purchase orders and reports screens.
+A Flutter mobile app, not yet released in any store, is built alongside the web app, with dashboard, invoices, quotes, customers, products, expenses, bills, purchase orders and reports screens.
 
 ## Architecture
 
@@ -34,11 +34,11 @@ A Flutter mobile app is built alongside the web app, with dashboard, invoices, q
 flowchart LR
     subgraph Clients
         WEB["Web app<br/>React + MUI<br/>(Azure Static Web Apps)"]
-        MOB["Mobile app<br/>Flutter"]
+        MOB["Mobile app<br/>Flutter<br/>(not yet released)"]
     end
 
     subgraph API["REST API (Azure App Service)"]
-        FLASK["Flask app<br/>JWT auth, roles and permissions,<br/>rate limiting, OpenAPI docs"]
+        FLASK["Flask app<br/>JWT auth, roles and permissions,<br/>rate limiting"]
         JOBS["Background jobs<br/>recurring invoices, reminders"]
         PDF["PDF invoices<br/>(ReportLab)"]
     end
@@ -64,32 +64,22 @@ flowchart LR
 
 ## Tech stack
 
-| Layer | Technology | Version |
-|---|---|---|
-| Web | React | 19 |
-| Web | Material UI (MUI) | 7 |
-| Web | React Router | 7 |
-| Web | TanStack Query | 5 |
-| Web | Chart.js and Recharts | 4 / 3 |
-| Web | Create React App (react-scripts) | 5.0.1 |
-| Web hosting | Azure Static Web Apps, Node 20 build | - |
-| Mobile | Flutter | 3.44.6 |
-| Mobile | Riverpod (state) | 2.5 |
-| Mobile | Dio (HTTP), go_router | 5.4 / 13.2 |
-| Mobile | fl_chart, Syncfusion PDF viewer | 0.68 / 27.1 |
-| API | Python | 3.12 |
-| API | Flask | 3.1.0 |
-| API | Flasgger (OpenAPI docs), Flask-Limiter | 0.9.7.1 / 3.5.0 |
-| API | PyJWT | 2.8.0 |
-| API | APScheduler | 3.10.4 |
-| API | ReportLab (PDF) | 3.6+ |
-| API | Gunicorn | 21.2.0 |
-| Data | Azure Cosmos DB (azure-cosmos SDK) | 4.6.0 |
-| Email | Azure Communication Services Email | 1.0.0 |
-| Files | Azure Blob Storage | 12.25.1 |
-| AI | Anthropic Claude API (bank statement parsing) | - |
-| Tests | pytest (API), flutter_test + mocktail (mobile), Jest (web) | - |
-| CI/CD | GitHub Actions | - |
+| Layer | Technology |
+|---|---|
+| Web | React, Material UI (MUI), React Router, TanStack Query |
+| Web | Chart.js and Recharts |
+| Web | Create React App |
+| Web hosting | Azure Static Web Apps |
+| Mobile (not yet released) | Flutter, Riverpod, Dio, go_router, fl_chart, Syncfusion PDF viewer |
+| API | Python, Flask, Flask-Limiter |
+| API | PyJWT, APScheduler |
+| API | ReportLab (PDF), Gunicorn |
+| Data | Azure Cosmos DB |
+| Email | Azure Communication Services Email |
+| Files | Azure Blob Storage |
+| AI | Anthropic Claude API (bank statement parsing) |
+| Tests | pytest (API), flutter_test + mocktail (mobile), Jest (web) |
+| CI/CD | GitHub Actions |
 
 ## How we build
 
