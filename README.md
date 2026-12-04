@@ -1,4 +1,16 @@
+<p align="center">
+  <img src="docs/media/banner.jpg" alt="Solidev Books: GST-ready invoicing and accounting for Indian small businesses" width="100%">
+</p>
+
 # Solidev Books
+
+<p>
+  <a href="https://solidevbooks.com"><img alt="Live web app" src="https://img.shields.io/badge/Web_app-solidevbooks.com-2563EB"></a>
+  <a href="https://demo.solidevbooks.com"><img alt="Try the demo" src="https://img.shields.io/badge/Demo-no_signup-10B981"></a>
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
+  <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white">
+</p>
 
 GST-ready invoicing and accounting for Indian small businesses, on the web.
 
@@ -10,6 +22,22 @@ Made by Solidev Electrosoft, a small product studio in India: https://solidevele
 ## Live product
 
 - Website (web app): https://solidevbooks.com
+
+## Screenshots
+
+Screenshots from the public demo workspace, which uses a made-up sample company: https://demo.solidevbooks.com
+
+<p align="center">
+  <img src="docs/media/screen-1.jpg" alt="Dashboard: Revenue, payments, expenses and overdue alerts" width="100%"><br>
+  <b>Dashboard</b>: Revenue, payments, expenses and overdue alerts
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/media/screen-2.jpg" alt="Invoices: Status filters, balances due and quick actions"><br><b>Invoices</b>: Status filters, balances due and quick actions</td>
+    <td align="center" width="50%"><img src="docs/media/screen-3.jpg" alt="Reports: Profit and loss with charts, ready to export"><br><b>Reports</b>: Profit and loss with charts, ready to export</td>
+  </tr>
+</table>
 
 ## What it does
 
